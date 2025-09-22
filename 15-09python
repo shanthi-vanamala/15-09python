@@ -1,0 +1,25 @@
+#string reverse
+s = "hello"
+rev = s[::-1]
+print("Reversed String:", rev)
+
+#sum of digits of each number in a list
+nums = [123, 456, 789]
+sums = [sum(int(d) for d in str(n)) for n in nums]
+print("Sum of digits list:", sums)
+
+#maximum digit in a given number
+num = 3789231
+max_digit = max(int(d) for d in str(num))
+print("Max digit:", max_digit)
+
+#maximum digit for every number in a list
+nums = [123, 456, 789, 908]
+max_digits = [max(int(d) for d in str(n)) for n in nums]
+print("Max digit for each number:", max_digits)
+
+
+
+
+
+
